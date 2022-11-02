@@ -9,7 +9,10 @@
 "DeepL無料版"ボタンを押したときに区切るポイントは改行直前の文章までになるようにしています．全く改行のない文章の場合はうまく働かないので，適当な位置で改行するようにしてください． また初回だけポップアップとしてブロックされることがあるので，利用しているブラウザでポップアップを許可するようにしてください．
 
 arXivであればDownload -> Other formatsからソースをダウンロードでき，展開すればペーパーのtexファイルが得られます．
-- [Viewing an article | arXiv](https://arxiv.org/help/view)
+- Viewing an article[(https://arxiv.org/help/view)](https://arxiv.org/help/view)
 - arXivのtexソースコードを展開する[(https://qiita.com/momomo_rimoto/items/ac5c1a3382506c4d3832)](https://qiita.com/momomo_rimoto/items/ac5c1a3382506c4d3832)
 
+またtexコードが取得できない場合でも，Mathpix Notesの機能を使えばpdfファイルからOCRでmmdコードに変換してくれます．mmd形式とは数式などの簡単なtexコマンドが使えるmarkdownみたいなもので，Mathpix Notesの機能でtexファイルに変換することもできます．無料アカウントでも毎月数十ページ程度変換できるので一度使ってみても良いと思います．
+- Using Snip web app to digitize PDFs[(https://mathpix.com/docs/snip/snip-with-pdfs)](https://mathpix.com/docs/snip/snip-with-pdfs)
+- What is Mathpix Markdown?[(https://mathpix.com/docs/mathpix-markdown/overview)](https://mathpix.com/docs/mathpix-markdown/overview)
 
